@@ -1,0 +1,15 @@
+package com;
+
+import java.util.Set;
+
+public class Problem1 {
+	
+	public static void main(String[] args) {
+		
+		int arry[]= {3,4,5,5,6,7,5,2};
+		
+		
+		Set<Integer>newArray=new Hash
+	}
+
+}
